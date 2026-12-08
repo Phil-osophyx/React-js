@@ -1,6 +1,7 @@
 
 import Checkout from "./Checkout";
 import Login from "./Login";
+import Logout from "./Logout";
 import { UserProvider } from "./context/UserContext";
 
 function App() {
@@ -9,6 +10,7 @@ function App() {
       <UserProvider>
         <Login />
         <Checkout />
+        <Logout />
       </UserProvider>
     </div>
   );
